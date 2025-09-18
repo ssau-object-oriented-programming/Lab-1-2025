@@ -1,0 +1,4 @@
+Manifest-Version: 1.0 
+Created-By: Prokopenko Andrey Pavlovich 
+Main-Class: MyFirstClass 
+ 
