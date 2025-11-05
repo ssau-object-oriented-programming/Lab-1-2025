@@ -1,3 +1,4 @@
-Manifest-Version: 1.0
-Created-By: Dorofeeva Aleksandra
-Main-Class: MyFirstClass
+Manifest-Version: 1.0 
+Created-By: Dorofeeva A.A. 
+Main-Class: MyFirstClass 
+ 
